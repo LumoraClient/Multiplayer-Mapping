@@ -3125,6 +3125,30 @@
         "labymod": "ghostly"
       }
     },
+    "giraw": {
+      "name": "Giraw.de",
+      "addresses": ["giraw.de"],
+      "categories": ["SURVIVAL", "ADVENTURE", "CUSTOM", "VANILLA"],
+      "icon": {
+        "file": "servers/giraw/icon.png",
+        "sha": "64f8c3789773f20dc32f24e5809a4a93cb700e1d",
+        "source": "bc5ab18cbf257a4e15c4d9640e53d1811638e076"
+      },
+      "background": {
+        "file": "servers/giraw/background.png",
+        "sha": "e60d4fe0be435afdb93faece9fa1f6e5ee16759d",
+        "source": "5485c59cfde785a93a2549d80dba39fd9d24ff57"
+      },
+      "gamemodes": [
+        {
+          "name": "Survival",
+          "versions": "26.3"
+        }
+      ],
+      "from": {
+        "norisk": "giraw"
+      }
+    },
     "gladmc": {
       "name": "GladMC",
       "addresses": ["jogar.gladmc.com", "gladmc.com.br"],
@@ -3153,12 +3177,12 @@
     },
     "glitzoriumx": {
       "name": "GlitzoriumX",
-      "addresses": ["glitzoriumx.de", "craftattack.construkter.dev"],
+      "addresses": ["glitzoriumx.de", "craftattack.construkter.dev", "challenges.glitzoriumx.de"],
       "categories": ["SURVIVAL", "BUILD", "VANILLA"],
       "icon": {
         "file": "servers/glitzoriumx/icon.png",
-        "sha": "9639f9ed3bf144c0457526ad00e5992baa700856",
-        "source": "d8df739f5f3b267ec0aaa4f158d481478b58fdc1"
+        "sha": "8662af1dc590dd34ee4571513cd98de6a1617eb1",
+        "source": "0a508d1d07056af4ef91325cf659bae10ad684c6"
       },
       "background": {
         "file": "servers/glitzoriumx/background.png",
@@ -5003,6 +5027,62 @@
         "labymod": "lockcraft"
       }
     },
+    "locogames": {
+      "name": "LocoGames",
+      "addresses": ["locogames.net", "play.locogames.net"],
+      "categories": ["MINIGAMES", "PVP"],
+      "icon": {
+        "file": "servers/locogames/icon.png",
+        "sha": "db702d9b0c5dc650830786ff658b15294b185d23",
+        "source": "c278a405bc7d4a166accea5651b655e3c531428c"
+      },
+      "background": {
+        "file": "servers/locogames/background.png",
+        "sha": "1441f6495077278c23eb8c1a97b19a3aa33ba765",
+        "source": "46e49dcc52241b876bf7cd53e19071e3e67070fa"
+      },
+      "gamemodes": [
+        {
+          "name": "Mace Roulette"
+        },
+        {
+          "name": "Party-Games"
+        },
+        {
+          "name": "Verstecken"
+        },
+        {
+          "name": "Eisschollen"
+        },
+        {
+          "name": "Turmchaos"
+        },
+        {
+          "name": "Lawine"
+        },
+        {
+          "name": "Wanted"
+        },
+        {
+          "name": "Staffelbau"
+        },
+        {
+          "name": "WardenHunt"
+        },
+        {
+          "name": "Buildguesser"
+        },
+        {
+          "name": "Riesenjagd"
+        },
+        {
+          "name": "Bodenlos"
+        }
+      ],
+      "from": {
+        "norisk": "locogames"
+      }
+    },
     "logisch": {
       "name": "Logisch Events",
       "addresses": ["logisch.tv"],
@@ -6261,6 +6341,25 @@
         "labymod": "nevract"
       }
     },
+    "nexosmp": {
+      "name": "NexoSMP",
+      "addresses": ["nexosmp.eu", "play.nexosmp.eu"],
+      "categories": ["SURVIVAL"],
+      "icon": {
+        "file": "servers/nexosmp/icon.png",
+        "sha": "ad7f682a2f818367d51437b7809e2ea4c999af52",
+        "source": "48189b9366a1869460a68121a6ee50869faf7620"
+      },
+      "background": {
+        "file": "servers/nexosmp/background.png",
+        "sha": "a0b60b47937886f9cf11a4652a165854710f3b99",
+        "source": "558589e767c262a7d41eb580cb892d856f6aa16d"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "nexosmp"
+      }
+    },
     "nextlevelcrimelife": {
       "name": "Nextlevel-Crimelife",
       "addresses": ["nextlevel-crimelife.de"],
@@ -6645,8 +6744,18 @@
     },
     "peakpvp": {
       "name": "PeakPvP",
-      "addresses": ["peakpvp.net"],
-      "categories": [],
+      "addresses": ["peakpvp.net", "na.peakpvp.net", "nae.peakpvp.net", "naw.peakpvp.net", "eu.peakpvp.net", "as.peakpvp.net"],
+      "categories": ["PVP", "MINIGAMES", "UHC"],
+      "icon": {
+        "file": "servers/peakpvp/icon.png",
+        "sha": "c042e6e8b664052715b79d28a12d8692738200e8",
+        "source": "2ffc1925bd25f66213e5e63893f37434d85391e8"
+      },
+      "background": {
+        "file": "servers/peakpvp/background.png",
+        "sha": "72023803615b342921924e03043d541f84404ab8",
+        "source": "ea196ea31c78b6319b5b19cb91ced3bec964cbc3"
+      },
       "gamemodes": [
         {
           "name": "Sumo",
@@ -6757,6 +6866,7 @@
         }
       ],
       "from": {
+        "norisk": "peakpvp",
         "labymod": "peakpvp"
       }
     },
@@ -9440,8 +9550,8 @@
       "categories": ["SURVIVAL"],
       "icon": {
         "file": "servers/vortexsmp/icon.png",
-        "sha": "b6b8c213849a40f8ce0060abf966bb567084cd73",
-        "source": "a0418b4b083693d9bd00fe607d7b96a6ed4a80df"
+        "sha": "b072c8c5486af77061dcf3009b4016bfaa90547d",
+        "source": "b392515bbd117cf8eeb754b08906705390503ea4"
       },
       "background": {
         "file": "servers/vortexsmp/background.png",
