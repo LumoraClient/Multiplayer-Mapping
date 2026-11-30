@@ -4741,6 +4741,25 @@
         "labymod": "lastcraft"
       }
     },
+    "latzixxsmp": {
+      "name": "LatzixxSMP",
+      "addresses": ["latzixxsmp.net"],
+      "categories": ["PVP", "SURVIVAL", "VANILLA", "CUSTOM"],
+      "icon": {
+        "file": "servers/latzixxsmp/icon.png",
+        "sha": "e74dbbd37332f0594dcfdd6597441bdb5e297242",
+        "source": "e8a18d3d5bae4dd1b1a2d9d9a046da00fe662ee7"
+      },
+      "background": {
+        "file": "servers/latzixxsmp/background.png",
+        "sha": "04a5c19e68c437174119e26e1c89d860831c42aa",
+        "source": "456bff4e7d1dbd9cb1c072fd50512be1889a1445"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "latzixxsmp"
+      }
+    },
     "lazerlife": {
       "name": "LazerLife Netzwerk",
       "addresses": ["lazerlife.de"],
