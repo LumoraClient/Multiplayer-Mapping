@@ -5628,6 +5628,20 @@
         "labymod": "mcpvpclub"
       }
     },
+    "meloncity": {
+      "name": "MelonCity",
+      "addresses": ["meloncity.de"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "CityBuild",
+          "color": "#32B52B"
+        }
+      ],
+      "from": {
+        "labymod": "meloncity"
+      }
+    },
     "meltich": {
       "name": "Meltich",
       "addresses": ["meltich.net"],
@@ -6171,6 +6185,15 @@
       ],
       "from": {
         "norisk": "mixelpixel"
+      }
+    },
+    "mmztnetwork": {
+      "name": "MatteoMitZweiT Network",
+      "addresses": ["lobby.matteomitzweit.cloud"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "mmztnetwork"
       }
     },
     "monumenta": {
@@ -7294,6 +7317,26 @@
       ],
       "from": {
         "labymod": "prismamc"
+      }
+    },
+    "prisme": {
+      "name": "Prisme",
+      "addresses": ["prisme.club"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "Duel",
+          "color": "#FF499C",
+          "versions": "1.8<1.8.9"
+        },
+        {
+          "name": "FFA",
+          "color": "#FF5555",
+          "versions": "1.8<1.8.9"
+        }
+      ],
+      "from": {
+        "labymod": "prisme"
       }
     },
     "projektweihnachten": {
