@@ -3883,8 +3883,8 @@
       "categories": ["SURVIVAL"],
       "icon": {
         "file": "servers/hugosmp/icon.png",
-        "sha": "0266ac06561f7a2130adda8f1224955b0ad7c34b",
-        "source": "86ddffc0ca77d306fa4075fce041080431e86637"
+        "sha": "3120197b69782a968e599fab784bd7815418e75a",
+        "source": "bd4507096dbd8818af5aeb774dcc303dce788cff"
       },
       "background": {
         "file": "servers/hugosmp/background.png",
@@ -5141,6 +5141,30 @@
       ],
       "from": {
         "labymod": "lostaroleros"
+      }
+    },
+    "lostattack": {
+      "name": "LostAttack.de",
+      "addresses": ["lostattack.de", "play.lostattack.de"],
+      "categories": ["SURVIVAL", "PVP"],
+      "icon": {
+        "file": "servers/lostattack/icon.png",
+        "sha": "e7c6913e25fc632c5dce25aaa7ff8c82aeb0e796",
+        "source": "04ae5585236362a6727781442d93efbece8c08e4"
+      },
+      "background": {
+        "file": "servers/lostattack/background.png",
+        "sha": "557bbd63176f65e66ae0d31191d3f8aec129e1c2",
+        "source": "128424c67131967c61b45ba70709c562e13a53f4"
+      },
+      "gamemodes": [
+        {
+          "name": "Survival",
+          "versions": "26.3"
+        }
+      ],
+      "from": {
+        "norisk": "lostattack"
       }
     },
     "lostvale": {
@@ -8334,6 +8358,35 @@
       "gamemodes": [],
       "from": {
         "labymod": "stormylagoon"
+      }
+    },
+    "storni": {
+      "name": "Storni Network",
+      "addresses": ["storni.eu", "play.storni.eu", "smp.storni.eu", "citybuild.storni.eu", "cb.storni.eu", "minigames.storni.eu", "lobby.storni.eu"],
+      "categories": ["SURVIVAL", "CITYBUILD", "MINIGAMES", "PVP"],
+      "icon": {
+        "file": "servers/storni/icon.png",
+        "sha": "66fe4ca7050b98149cd05daa9138301d8519192e",
+        "source": "df2ad10680343c945822d4421a92a163258ae522"
+      },
+      "background": {
+        "file": "servers/storni/background.png",
+        "sha": "824be52c2d6ac958c6e37ce5ef97771613aef1b5",
+        "source": "3109a131864fce4a367b3da2733bc4677c1b41d1"
+      },
+      "gamemodes": [
+        {
+          "name": "Survival SMP"
+        },
+        {
+          "name": "Citybuild"
+        },
+        {
+          "name": "Minigames"
+        }
+      ],
+      "from": {
+        "norisk": "storni"
       }
     },
     "stratusnetwork": {
