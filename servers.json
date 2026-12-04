@@ -4747,8 +4747,8 @@
       "categories": ["PVP", "SURVIVAL", "VANILLA", "CUSTOM"],
       "icon": {
         "file": "servers/latzixxsmp/icon.png",
-        "sha": "e74dbbd37332f0594dcfdd6597441bdb5e297242",
-        "source": "e8a18d3d5bae4dd1b1a2d9d9a046da00fe662ee7"
+        "sha": "3046b8ca3478d5cce4430ca18cc14319d5371b4b",
+        "source": "610fe4f11138c93381d2bf0363663efbbd895de3"
       },
       "background": {
         "file": "servers/latzixxsmp/background.png",
@@ -5880,6 +5880,28 @@
         "labymod": "minehub"
       }
     },
+    "minehubdk": {
+      "name": "MineHub.dk",
+      "addresses": ["minehub.dk"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "Torvet",
+          "color": "#00AAFF"
+        },
+        {
+          "name": "Fabrikken",
+          "color": "#FF8C00"
+        },
+        {
+          "name": "Kolonien",
+          "color": "#55C83C"
+        }
+      ],
+      "from": {
+        "labymod": "minehubdk"
+      }
+    },
     "minehut": {
       "name": "Minehut",
       "addresses": ["mc.minehut.com", "minehut.com", "minehut.gg"],
@@ -6209,6 +6231,35 @@
       ],
       "from": {
         "norisk": "mixelpixel"
+      }
+    },
+    "mizora": {
+      "name": "Mizora",
+      "addresses": ["play.mizora.net", "mizora.net"],
+      "categories": ["MINIGAMES", "PVP"],
+      "icon": {
+        "file": "servers/mizora/icon.png",
+        "sha": "223700d6f4c1c0537cc6786800efab7c09d31e55",
+        "source": "252c9c6739264ec35aa9225e02da8f4cdb0a7027"
+      },
+      "background": {
+        "file": "servers/mizora/background.png",
+        "sha": "373735818d2baefed0f9f27f94f4be079ecd8f58",
+        "source": "0c8f285d03316959ba547d29d20b728a69350add"
+      },
+      "gamemodes": [
+        {
+          "name": "Duels"
+        },
+        {
+          "name": "Freefall"
+        },
+        {
+          "name": "Events"
+        }
+      ],
+      "from": {
+        "norisk": "mizora"
       }
     },
     "mmztnetwork": {
@@ -6610,6 +6661,31 @@
       "from": {
         "norisk": "oasisworld",
         "labymod": "oasisworld"
+      }
+    },
+    "oasone": {
+      "name": "oasone",
+      "addresses": ["oasone.com"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "Freebuild Elfen",
+          "color": "#5BC06B",
+          "versions": "1.21.11<*"
+        },
+        {
+          "name": "Freebuild Menschen",
+          "color": "#E8B04A",
+          "versions": "1.21.11<*"
+        },
+        {
+          "name": "Freebuild Zwerge",
+          "color": "#C0533A",
+          "versions": "1.21.11<*"
+        }
+      ],
+      "from": {
+        "labymod": "oasone"
       }
     },
     "oberueberhausen": {
@@ -7944,6 +8020,28 @@
       ],
       "from": {
         "labymod": "signalsmp"
+      }
+    },
+    "sirmc": {
+      "name": "SIRMC",
+      "addresses": ["sirmc.de"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "Citybuild",
+          "color": "#55AA55"
+        },
+        {
+          "name": "SMP",
+          "color": "#D99B38"
+        },
+        {
+          "name": "Skyblock",
+          "color": "#55AAFF"
+        }
+      ],
+      "from": {
+        "labymod": "sirmc"
       }
     },
     "skibidicraft": {
