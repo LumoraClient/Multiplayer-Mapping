@@ -374,6 +374,25 @@
         "labymod": "astralmc"
       }
     },
+    "ateria": {
+      "name": "Ateria.net",
+      "addresses": ["ateria.net"],
+      "categories": ["PVP", "SURVIVAL", "MINIGAMES"],
+      "icon": {
+        "file": "servers/ateria/icon.png",
+        "sha": "95da7de89933888df44b75ab633c63e9bdbde54d",
+        "source": "823be016620f7b564104773c47c847d171b12df3"
+      },
+      "background": {
+        "file": "servers/ateria/background.png",
+        "sha": "73aae90380ded72721b34fc2f02284ea2616b9b1",
+        "source": "ff921bf047af98393ee1b6358ed71989184ae71f"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "ateria"
+      }
+    },
     "avesclub": {
       "name": "AvesClub",
       "addresses": ["avesclub.net", "play.avesclub.net"],
@@ -3830,6 +3849,25 @@
         "labymod": "horusmc"
       }
     },
+    "hugesmp": {
+      "name": "HugeSMP",
+      "addresses": ["hugesmp.net"],
+      "categories": ["SURVIVAL", "MINIGAMES"],
+      "icon": {
+        "file": "servers/hugesmp/icon.png",
+        "sha": "eda632f5cfcc0f19f33b62fc592c8a4d7e6e2cac",
+        "source": "4f347b20295f88f7a7a645dcdcdd7482c865e69d"
+      },
+      "background": {
+        "file": "servers/hugesmp/background.png",
+        "sha": "45fd264b58bbb40e0db91fd4da40b0f22ddf9488",
+        "source": "67d00234c2d43befe8bb657ef26a8de7d8f765f5"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "hugesmp"
+      }
+    },
     "hugopvp": {
       "name": "HugoPVP",
       "addresses": ["hugopvp.net"],
@@ -6604,6 +6642,38 @@
         "norisk": "novablocks"
       }
     },
+    "noxora": {
+      "name": "NoxoraNET",
+      "addresses": ["noxora.net", "noxora.de"],
+      "categories": ["PVP", "UHC"],
+      "icon": {
+        "file": "servers/noxora/icon.png",
+        "sha": "4cbada7efe3cec211b4962f4dc5c78910738acbe",
+        "source": "8a58e1c1dc8d8492bb4c7c0f3669487d05cb731d"
+      },
+      "background": {
+        "file": "servers/noxora/background.png",
+        "sha": "984b0bd2a2948b43a2faf666beefec7715222c54",
+        "source": "63fbefa6ad75efaeebcaf56d90fa4dc397c693c4"
+      },
+      "gamemodes": [
+        {
+          "name": "Duels",
+          "versions": "1.21<*"
+        },
+        {
+          "name": "Meetups",
+          "versions": "1.21<*"
+        },
+        {
+          "name": "FFA",
+          "versions": "1.21<*"
+        }
+      ],
+      "from": {
+        "norisk": "noxora"
+      }
+    },
     "nucleoid": {
       "name": "Nucleoid",
       "addresses": ["nucleoid.xyz"],
@@ -8207,6 +8277,25 @@
       ],
       "from": {
         "labymod": "smashmc"
+      }
+    },
+    "smuk": {
+      "name": "SMUK Network",
+      "addresses": ["smuk-studios.de", "play.smuk-studios.de", "smuk-network.de"],
+      "categories": ["MINIGAMES"],
+      "icon": {
+        "file": "servers/smuk/icon.png",
+        "sha": "45c98e8173d17284e7e9c9c2245e688163e184fe",
+        "source": "c091d9d3c5ad643a1380465fcb93bc41cc9cc373"
+      },
+      "background": {
+        "file": "servers/smuk/background.png",
+        "sha": "79f9efb3305a1384118b453564808c266d286983",
+        "source": "b801b39fab83965f23a40715f55f2400b770d527"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "smuk"
       }
     },
     "snowprac": {
