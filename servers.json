@@ -539,6 +539,30 @@
         "labymod": "badhub"
       }
     },
+    "bagelsmp": {
+      "name": "BagelSMP",
+      "addresses": ["bagelsmp.com", "bagelsmp.org", "baglesmp.com", "baglesmp.net"],
+      "categories": ["SURVIVAL", "PVP"],
+      "icon": {
+        "file": "servers/bagelsmp/icon.png",
+        "sha": "a1b16e1f9b89c2a6c2abc6e916c2a7dbdafd0c4a",
+        "source": "1381f85fcdeb5bddfcde51506a3d7339d8f77384"
+      },
+      "background": {
+        "file": "servers/bagelsmp/background.png",
+        "sha": "8f9c37b26e1a42ddc80d0700fa7ebc41192d372a",
+        "source": "ba9470ccf1c404eb7a3c4d71a02a6ba3fed5b666"
+      },
+      "gamemodes": [
+        {
+          "name": "SMP",
+          "versions": "1.21<*"
+        }
+      ],
+      "from": {
+        "norisk": "bagelsmp"
+      }
+    },
     "battlecraft": {
       "name": "BattleCraft Netzwerk",
       "addresses": ["battlecraft.eu"],
@@ -654,6 +678,34 @@
       ],
       "from": {
         "labymod": "bencraft"
+      }
+    },
+    "benjamy": {
+      "name": "benjamy Netzwerk",
+      "addresses": ["benjamy.de"],
+      "categories": ["PVP", "KITPVP", "SURVIVAL", "VANILLA"],
+      "icon": {
+        "file": "servers/benjamy/icon.png",
+        "sha": "8fecc3e259c31900dae897d9186582de799f9a6e",
+        "source": "f3a31f8c96476ff9f4a03c5f1ab5174a20308e78"
+      },
+      "background": {
+        "file": "servers/benjamy/background.png",
+        "sha": "6391391884a9c80a92141e5cdad03398851d65eb",
+        "source": "9e9a45d5985ed3f170c9c1257fff2a4ec4dc75eb"
+      },
+      "gamemodes": [
+        {
+          "name": "PvP",
+          "versions": "1.8<*"
+        },
+        {
+          "name": "Vanilla",
+          "versions": "1.8<*"
+        }
+      ],
+      "from": {
+        "norisk": "benjamy"
       }
     },
     "bingomc": {
@@ -7674,6 +7726,36 @@
         "labymod": "pvprivals"
       }
     },
+    "pvpwarcraft": {
+      "name": "PvP-WarCraft",
+      "addresses": ["mc.pvp-warcraft.net", "pvp-warcraft.net"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "PvPCheat",
+          "color": "#9B4DFF"
+        },
+        {
+          "name": "PvPBox",
+          "color": "#FFB02E"
+        },
+        {
+          "name": "MMORPG",
+          "color": "#1FD8B0"
+        },
+        {
+          "name": "Donjon",
+          "color": "#E94B4B"
+        },
+        {
+          "name": "Noël",
+          "color": "#5FC2FF"
+        }
+      ],
+      "from": {
+        "labymod": "pvpwarcraft"
+      }
+    },
     "raidrise": {
       "name": "RaidRise",
       "addresses": ["mc.raidrise.com"],
@@ -7944,6 +8026,15 @@
       "gamemodes": [],
       "from": {
         "labymod": "roxbot"
+      }
+    },
+    "sahratribe": {
+      "name": "Sahra Tribe",
+      "addresses": ["play.sahratribe.com"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "sahratribe"
       }
     },
     "schokiefynet": {
@@ -9124,6 +9215,24 @@
       ],
       "from": {
         "labymod": "thevace"
+      }
+    },
+    "tigernet": {
+      "name": "TigerNet",
+      "addresses": ["play.tigerworld.fun"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "CityBuild",
+          "color": "#FFA500"
+        },
+        {
+          "name": "Survival",
+          "color": "#41C46A"
+        }
+      ],
+      "from": {
+        "labymod": "tigernet"
       }
     },
     "timolia": {
