@@ -686,13 +686,13 @@
       "categories": ["PVP", "KITPVP", "SURVIVAL", "VANILLA"],
       "icon": {
         "file": "servers/benjamy/icon.png",
-        "sha": "8fecc3e259c31900dae897d9186582de799f9a6e",
-        "source": "f3a31f8c96476ff9f4a03c5f1ab5174a20308e78"
+        "sha": "d174ac7b5cc296dfd63ecbf23bb8636c66803507",
+        "source": "b440f1d57ccfefeec07cb2522b07863306a5c430"
       },
       "background": {
         "file": "servers/benjamy/background.png",
-        "sha": "6391391884a9c80a92141e5cdad03398851d65eb",
-        "source": "9e9a45d5985ed3f170c9c1257fff2a4ec4dc75eb"
+        "sha": "400fdf199d3b3126302a33c274b3baf2b50b8597",
+        "source": "4f9f60e20cb77310c6febdff7bf1457afef1918d"
       },
       "gamemodes": [
         {
