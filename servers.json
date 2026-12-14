@@ -556,11 +556,12 @@
       "gamemodes": [
         {
           "name": "SMP",
-          "versions": "1.21<*"
+          "color": "#F7A64A"
         }
       ],
       "from": {
-        "norisk": "bagelsmp"
+        "norisk": "bagelsmp",
+        "labymod": "bagelsmp"
       }
     },
     "battlecraft": {
@@ -837,6 +838,30 @@
       "categories": [],
       "gamemodes": [
         {
+          "name": "SMP",
+          "color": "#55FF55"
+        },
+        {
+          "name": "Practice",
+          "color": "#FF5555"
+        },
+        {
+          "name": "PvP",
+          "color": "#FF5555"
+        },
+        {
+          "name": "SkyPvP",
+          "color": "#FF5555"
+        },
+        {
+          "name": "Prison",
+          "color": "#FF5555"
+        },
+        {
+          "name": "BedWars",
+          "color": "#AA0000"
+        },
+        {
           "name": "Pillars of Fortune",
           "color": "#D4AF37"
         },
@@ -849,28 +874,12 @@
           "color": "#AA0000"
         },
         {
-          "name": "BedWars",
-          "color": "#AA0000"
-        },
-        {
-          "name": "PvP",
-          "color": "#FF5555"
-        },
-        {
           "name": "SkyWars",
           "color": "#55FFFF"
         },
         {
-          "name": "Prison",
-          "color": "#FF5555"
-        },
-        {
           "name": "Creative",
           "color": "#55FFFF"
-        },
-        {
-          "name": "SkyPvP",
-          "color": "#FF5555"
         },
         {
           "name": "Disasters",
@@ -963,6 +972,15 @@
       ],
       "from": {
         "labymod": "blocksmc"
+      }
+    },
+    "blocksquared": {
+      "name": "BlockSquared",
+      "addresses": ["blocksquared.net"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "blocksquared"
       }
     },
     "blotcraft": {
@@ -1799,6 +1817,15 @@
       ],
       "from": {
         "labymod": "craftportal"
+      }
+    },
+    "craftq": {
+      "name": "CraftQ",
+      "addresses": ["craftq.de"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "craftq"
       }
     },
     "craftvalley": {
@@ -2818,15 +2845,6 @@
       ],
       "from": {
         "labymod": "farmmc"
-      }
-    },
-    "femsiimc": {
-      "name": "Femsii-MC",
-      "addresses": ["mc.femsii.de"],
-      "categories": [],
-      "gamemodes": [],
-      "from": {
-        "labymod": "femsiimc"
       }
     },
     "firsthit": {
@@ -4397,6 +4415,15 @@
         "labymod": "imaginefun"
       }
     },
+    "irisnetwork": {
+      "name": "Iris Network",
+      "addresses": ["play.iriscraft.org", "iriscraft.org"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "irisnetwork"
+      }
+    },
     "jkmc": {
       "name": "JKMC",
       "addresses": ["mc.jkmc.fr", "jkmc.fr"],
@@ -5740,6 +5767,15 @@
       ],
       "from": {
         "labymod": "mcpvpclub"
+      }
+    },
+    "mcwar": {
+      "name": "MCWAR",
+      "addresses": ["mcwar.co"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "mcwar"
       }
     },
     "meloncity": {
@@ -9895,6 +9931,15 @@
         "labymod": "verdox"
       }
     },
+    "vetroforge": {
+      "name": "VetroForge",
+      "addresses": ["play.vetroforge.net", "vetroforge.net"],
+      "categories": [],
+      "gamemodes": [],
+      "from": {
+        "labymod": "vetroforge"
+      }
+    },
     "veylor": {
       "name": "Veylor.NET",
       "addresses": ["veylor.net"],
@@ -9931,7 +9976,7 @@
     },
     "voidlight": {
       "name": "VoidLight",
-      "addresses": ["voidlight.cloud"],
+      "addresses": ["voidlight.cloud", "voidlight.de"],
       "categories": [],
       "gamemodes": [
         {
@@ -9949,6 +9994,10 @@
         {
           "name": "DeadLine",
           "color": "#22B9A8"
+        },
+        {
+          "name": "Chess",
+          "color": "#DEE3E6"
         }
       ],
       "from": {
