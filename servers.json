@@ -10282,6 +10282,20 @@
         "norisk": "world-of-wonders"
       }
     },
+    "worldpvp": {
+      "name": "Rede World",
+      "addresses": ["worldpvp.com.br"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "Rankup",
+          "color": "#FFFFFF"
+        }
+      ],
+      "from": {
+        "labymod": "worldpvp"
+      }
+    },
     "wynncraft": {
       "name": "Wynncraft",
       "addresses": ["play.wynncraft.com", "wynncraft.com"],
