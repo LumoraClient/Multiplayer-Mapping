@@ -10353,6 +10353,25 @@
         "labymod": "zafiriamc"
       }
     },
+    "zavomc": {
+      "name": "ZavoMC",
+      "addresses": ["zavomc.de"],
+      "categories": ["SURVIVAL", "VANILLA"],
+      "icon": {
+        "file": "servers/zavomc/icon.png",
+        "sha": "7adc1874385b74ec713e0843268a0c729678a655",
+        "source": "b268edb95a60c9f82beb6242ab7b4aaa378ec06c"
+      },
+      "background": {
+        "file": "servers/zavomc/background.png",
+        "sha": "c91cffea51003d6f79e25f730d845fd981bcd0ca",
+        "source": "bf9007792364dd43f989e9a2a38aaca490e75ecb"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "zavomc"
+      }
+    },
     "zedarmc": {
       "name": "ZedarMC",
       "addresses": ["zedarmc.com"],
