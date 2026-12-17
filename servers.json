@@ -3621,6 +3621,29 @@
         "labymod": "hamstersmp"
       }
     },
+    "hanamismp": {
+      "name": "HanamiSMP",
+      "addresses": ["hanamismp.de", "hanamismp.net", "hanamismp.com"],
+      "categories": ["PVP"],
+      "icon": {
+        "file": "servers/hanamismp/icon.png",
+        "sha": "20c04637a8ff9d070ddb9070e165dab0bd5073c1",
+        "source": "13fb871074fdd9742d0f009be92c8a7b5857e852"
+      },
+      "background": {
+        "file": "servers/hanamismp/background.png",
+        "sha": "bc05f03fe14f0eb302e951bf873473e719a06f63",
+        "source": "443fc0daaf270828c4570d8215deaabe53036689"
+      },
+      "gamemodes": [
+        {
+          "name": "SMP"
+        }
+      ],
+      "from": {
+        "norisk": "hanamismp"
+      }
+    },
     "heeph": {
       "name": "Heeph",
       "addresses": ["heeph.club"],
@@ -8680,8 +8703,8 @@
       "categories": ["SURVIVAL", "CITYBUILD", "MINIGAMES", "PVP"],
       "icon": {
         "file": "servers/storni/icon.png",
-        "sha": "66fe4ca7050b98149cd05daa9138301d8519192e",
-        "source": "df2ad10680343c945822d4421a92a163258ae522"
+        "sha": "2bff4037be22cad0c17f1b41f3db125e92f0283b",
+        "source": "3884081119e27284855fa51443c7df906017ebff"
       },
       "background": {
         "file": "servers/storni/background.png",
