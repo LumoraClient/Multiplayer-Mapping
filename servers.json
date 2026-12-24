@@ -2286,6 +2286,25 @@
         "norisk": "dropsmp"
       }
     },
+    "duelprac": {
+      "name": "DuelPrac",
+      "addresses": ["duelprac.net", "play.duelprac.net"],
+      "categories": ["PVP", "KITPVP", "HG"],
+      "icon": {
+        "file": "servers/duelprac/icon.png",
+        "sha": "4ae7d55e181ef7e1b316c875d1a2482fe7c43328",
+        "source": "a0deb9e7d4481c3961f28637d68f1f4fb8852dca"
+      },
+      "background": {
+        "file": "servers/duelprac/background.png",
+        "sha": "95a0e866a1d48b59776e5c8ba21f504f28082300",
+        "source": "cac13bf776ae6bc7004357df923d19a3541e060d"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "duelprac"
+      }
+    },
     "dyemc": {
       "name": "DYEMC",
       "addresses": ["dyemc.eu"],
