@@ -14,6 +14,20 @@
         "labymod": "2b2t"
       }
     },
+    "abyssia": {
+      "name": "Abyssia",
+      "addresses": ["abyssia.it"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "Prison",
+          "color": "#1FC8C8"
+        }
+      ],
+      "from": {
+        "labymod": "abyssia"
+      }
+    },
     "advancius": {
       "name": "Advancius Network",
       "addresses": ["mc.advancius.net"],
@@ -6417,17 +6431,21 @@
       },
       "gamemodes": [
         {
-          "name": "Duels"
+          "name": "Duels",
+          "color": "#FFD23F"
         },
         {
-          "name": "Freefall"
+          "name": "Tower Defence",
+          "color": "#3F9A3F"
         },
         {
-          "name": "Events"
+          "name": "Events",
+          "color": "#A855F7"
         }
       ],
       "from": {
-        "norisk": "mizora"
+        "norisk": "mizora",
+        "labymod": "mizora"
       }
     },
     "mmztnetwork": {
@@ -8185,6 +8203,20 @@
         "labymod": "screen"
       }
     },
+    "secondmc": {
+      "name": "SecondMC",
+      "addresses": ["secondmc.de"],
+      "categories": [],
+      "gamemodes": [
+        {
+          "name": "CityBuild",
+          "color": "#7C3AED"
+        }
+      ],
+      "from": {
+        "labymod": "secondmc"
+      }
+    },
     "senorpollo": {
       "name": "SenorPollo Netzwerk",
       "addresses": ["senorpollo.net"],
@@ -9171,6 +9203,97 @@
       ],
       "from": {
         "labymod": "talonmc"
+      }
+    },
+    "teamfitz": {
+      "name": "Team Fitz",
+      "addresses": ["team-fitz.de"],
+      "categories": ["MINIGAMES", "PVP", "KITPVP"],
+      "icon": {
+        "file": "servers/teamfitz/icon.png",
+        "sha": "209d095368cfb2a1817e6ec23b9f0c259ca2860a",
+        "source": "64cfb03e020d740f2ec6365382bbfa59daba2dc1"
+      },
+      "background": {
+        "file": "servers/teamfitz/background.png",
+        "sha": "7b9c608c866a0164c4579dd2d90b871bb5a4ea07",
+        "source": "36c0bd9f43da5d0da066df3ae28ef679ed7ba749"
+      },
+      "gamemodes": [
+        {
+          "name": "BedWars",
+          "color": "#FF5555",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "SkyWars",
+          "color": "#55FFFF",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Hero Arena",
+          "color": "#9B7BFF",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Party Games",
+          "color": "#FF6FB5",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Säulensturm",
+          "color": "#3FD0C9",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Shadow Hunt",
+          "color": "#AA0000",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "1v1",
+          "color": "#FFFF55",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Jump League",
+          "color": "#A5E03A",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Survival Games",
+          "color": "#00AA00",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Beacon Clash",
+          "color": "#5555FF",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Feder Fight",
+          "color": "#FF55FF",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "GetDown",
+          "color": "#55FF55",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Cookie Tower",
+          "color": "#FFAA00",
+          "versions": "26.3<*"
+        },
+        {
+          "name": "Bau-Battle",
+          "color": "#FFB02E",
+          "versions": "26.3<*"
+        }
+      ],
+      "from": {
+        "norisk": "teamfitz",
+        "labymod": "teamfitz"
       }
     },
     "teamholy": {
