@@ -2300,6 +2300,62 @@
         "norisk": "dropsmp"
       }
     },
+    "duellia": {
+      "name": "Duellia",
+      "addresses": ["duellia.de", "play.duellia.de"],
+      "categories": ["PVP", "MINIGAMES"],
+      "icon": {
+        "file": "servers/duellia/icon.png",
+        "sha": "1f39ed351374392112e4636477edb9f9e637d5e3",
+        "source": "5870714e50002638961ffb078e3f3a125b52fef2"
+      },
+      "background": {
+        "file": "servers/duellia/background.png",
+        "sha": "69c482362a05a204a342a1d2ed4b9932d43b8d12",
+        "source": "0ce8e0ab65f671ddfc5bf5b7c27d89e9bce58d09"
+      },
+      "gamemodes": [
+        {
+          "name": "Duels"
+        },
+        {
+          "name": "Mace Roulette"
+        },
+        {
+          "name": "Turmchaos"
+        },
+        {
+          "name": "Prop Hunt"
+        },
+        {
+          "name": "Eisschollen"
+        },
+        {
+          "name": "Lawine"
+        },
+        {
+          "name": "Speed UHC"
+        },
+        {
+          "name": "Bordalarm"
+        },
+        {
+          "name": "Wanted"
+        },
+        {
+          "name": "WardenHunt"
+        },
+        {
+          "name": "Staffelbau"
+        },
+        {
+          "name": "Buildguesser"
+        }
+      ],
+      "from": {
+        "norisk": "duellia"
+      }
+    },
     "duelprac": {
       "name": "DuelPrac",
       "addresses": ["duelprac.net", "play.duelprac.net"],
