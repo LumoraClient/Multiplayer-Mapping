@@ -1836,9 +1836,25 @@
     "craftq": {
       "name": "CraftQ",
       "addresses": ["craftq.de"],
-      "categories": [],
-      "gamemodes": [],
+      "categories": ["SURVIVAL", "CITYBUILD"],
+      "icon": {
+        "file": "servers/craftq/icon.png",
+        "sha": "77ee5d53ce284c4b1c1b098b4b2a34d1da83e006",
+        "source": "29c3b13d4ffc9fc0cf1e00a4088a74a8912c8bca"
+      },
+      "background": {
+        "file": "servers/craftq/background.png",
+        "sha": "ca269602e192b446db05f670a4c1299983b688bc",
+        "source": "2246a8f2a7db855e59e592a4e9a5026e148e2e8c"
+      },
+      "gamemodes": [
+        {
+          "name": "Survival",
+          "versions": "26.3"
+        }
+      ],
       "from": {
+        "norisk": "craftq",
         "labymod": "craftq"
       }
     },
@@ -2530,8 +2546,8 @@
       },
       "background": {
         "file": "servers/elyntria/background.png",
-        "sha": "6a43af3ab1b8821795120753b85bb32ff8444140",
-        "source": "e4c839c7626bda9c2e9157a5322bf5815d4a0532"
+        "sha": "13c9a6877ab43bd12c21fcdae0574f7869959101",
+        "source": "19d5165ce1f18aa65e8606d3f5674108dd14cc15"
       },
       "gamemodes": [
         {
@@ -4037,13 +4053,13 @@
       "categories": ["SURVIVAL", "MINIGAMES"],
       "icon": {
         "file": "servers/hugesmp/icon.png",
-        "sha": "eda632f5cfcc0f19f33b62fc592c8a4d7e6e2cac",
-        "source": "4f347b20295f88f7a7a645dcdcdd7482c865e69d"
+        "sha": "9672c12b0345e4e49d74774bceadf83bcf9ea44c",
+        "source": "85395ceb48bff7f3f311a6ce689a475b042dbf3b"
       },
       "background": {
         "file": "servers/hugesmp/background.png",
-        "sha": "45fd264b58bbb40e0db91fd4da40b0f22ddf9488",
-        "source": "67d00234c2d43befe8bb657ef26a8de7d8f765f5"
+        "sha": "93b27dc7ea85849b8a8ae680066372b9316f072d",
+        "source": "0dba46de1d5156478e06d4649b088ba7b5a9e757"
       },
       "gamemodes": [],
       "from": {
@@ -4805,6 +4821,29 @@
       ],
       "from": {
         "labymod": "kokscraft"
+      }
+    },
+    "krakesmp": {
+      "name": "KrakeSMP",
+      "addresses": ["krakesmp.net"],
+      "categories": ["PVP", "SURVIVAL", "KITPVP", "CUSTOM"],
+      "icon": {
+        "file": "servers/krakesmp/icon.png",
+        "sha": "f956637638647dabfb6a5d7fffb96de06cbfae78",
+        "source": "55f1f18a19ad13691f6589b52dc4624167cc7251"
+      },
+      "background": {
+        "file": "servers/krakesmp/background.png",
+        "sha": "a510f53d11079a832bf8b0e51c042e047eaf9f3d",
+        "source": "133c9e8ff61f28c904138626dfaa134e8a08f088"
+      },
+      "gamemodes": [
+        {
+          "name": "Survival"
+        }
+      ],
+      "from": {
+        "norisk": "krakesmp"
       }
     },
     "krypticmc": {
@@ -5783,6 +5822,30 @@
         "labymod": "mcheroes"
       }
     },
+    "mchg": {
+      "name": "MCHG Hardcore Games",
+      "addresses": ["playmchg.com"],
+      "categories": ["HG", "PVP", "KITPVP"],
+      "icon": {
+        "file": "servers/mchg/icon.png",
+        "sha": "58bd8969dfafc6cc6e92a1c945e853d17f6ed2ba",
+        "source": "433540ca5007899810304967665e11db07686c84"
+      },
+      "background": {
+        "file": "servers/mchg/background.png",
+        "sha": "fa24bf62acadb5c1d7b207fb4c2dbfee8e769589",
+        "source": "ab4624d33c89545e6cfd2bdb431d364783ecda2a"
+      },
+      "gamemodes": [
+        {
+          "name": "Hardcore Games",
+          "versions": "1.8.9"
+        }
+      ],
+      "from": {
+        "norisk": "mchg"
+      }
+    },
     "mchub": {
       "name": "MCHub",
       "addresses": ["mchub.com"],
@@ -6443,6 +6506,30 @@
         "labymod": "mist"
       }
     },
+    "mivalu": {
+      "name": "Mivalu",
+      "addresses": ["mivalu.net"],
+      "categories": ["SURVIVAL", "PVP", "CUSTOM"],
+      "icon": {
+        "file": "servers/mivalu/icon.png",
+        "sha": "d2f885e14dfa70dc68500244b32d9ffeb7dea78b",
+        "source": "19cc16b8cf5e3c6ea01adf1d1cf1c08bca046387"
+      },
+      "background": {
+        "file": "servers/mivalu/background.png",
+        "sha": "279917318398128240b28601b96704ff1b0a61dc",
+        "source": "faac4348b05dbf67298a1b8c995407406191a468"
+      },
+      "gamemodes": [
+        {
+          "name": "SMP",
+          "versions": "1.21<*"
+        }
+      ],
+      "from": {
+        "norisk": "mivalu"
+      }
+    },
     "mixelpixel": {
       "name": "MixelPixel",
       "addresses": ["mixelpixel.net"],
@@ -6726,6 +6813,25 @@
       "gamemodes": [],
       "from": {
         "labymod": "nextlevelcrimelife"
+      }
+    },
+    "nexysmp": {
+      "name": "NexySMP",
+      "addresses": ["nexysmp.net"],
+      "categories": ["SURVIVAL", "PVP"],
+      "icon": {
+        "file": "servers/nexysmp/icon.png",
+        "sha": "1242a46be9a528efde01e37468ead09d7e59708d",
+        "source": "0d5aae2d45889a7be6f975e0ad9df6b4d96a4e36"
+      },
+      "background": {
+        "file": "servers/nexysmp/background.png",
+        "sha": "5a75ac4b31f7573b0633fa30401e29f76f1f0c3a",
+        "source": "46d6ef639a99f79ec4021a03eab5b14902ca045a"
+      },
+      "gamemodes": [],
+      "from": {
+        "norisk": "nexysmp"
       }
     },
     "nichtafk": {
